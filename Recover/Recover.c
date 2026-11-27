@@ -25,6 +25,7 @@ int main(int argc, char *argv[])
 
     char filename[8];
 
+
     while (fread(buffer, 1, 512, card) == 512)
     {
         if (buffer[0] == 0xff &&
